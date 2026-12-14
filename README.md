@@ -1,76 +1,21 @@
-# Hola, soy Octavio 👋
+# Octavio Bissutti
 
+Full stack developer from Rosario, Argentina. I build and run production systems for small businesses: WhatsApp bots with AI, QR ordering and payments, and automations that save people hours every week.
 
-<img align='right' src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="250">
+### What I'm working on
+- **BISCAS** (since Sep 2025): my own software studio. I design, build and maintain every product, from backend to deploy.
+- **Atajo**: QR ordering and payments for bars and restaurants, in daily use in Rosario. React PWA, FastAPI, PostgreSQL, Mercado Pago, WebSockets.
+- **WhatsApp sales bots for real estate**: multi-tenant platform on Meta's WhatsApp Cloud API (BISCAS is a Meta Tech Provider). It answers with live Tokko Broker listings, books visits and hands off to a human.
+- **Bid monitor**: checks 36 US government procurement portals with GitHub Actions and sends a weekly report.
 
-</br>
-</br>
+### Before BISCAS
+- **Cybersecurity analyst (IAM)** for YPF at Stefanini and Megatech, 2023 – 2025: Active Directory, Azure / Microsoft Entra ID, Unix permissions, ServiceNow, Safeguard.
+- **Frontend developer** at Stefanini, 2022 – 2023: Angular, C++ and Vue.
 
+### Stack
+Python · FastAPI · Node.js · PostgreSQL · React · TypeScript · Vue · WhatsApp Cloud API · LLMs · Mercado Pago · Docker · Railway · Cloudflare · Neon · Sentry
 
-Soy Frontend Web developer👨‍💻. 
-Me encanta el trabajo en equipo, resolver problemas, aprender nuevas tecnologías y superar mis conocimientos en las que utilizo a diario: JavaScript, React, Redux, Vue Js, HTML5, CSS3.
+### How I work
+I taught myself most of what I use, by shipping products to production and keeping them running. I use AI every day and I review and test everything it writes. Most client code is private, but I can show it in a demo on request.
 
----
-- Actualmente trabajando como desarrollador web en Stefanini LATAM.
-- 📚  Mis mejores habilidades: **Javascript, React, Redux, Vue Js**.
-- 🌱 Tecnologías que me gustaría aprender: **React Native, Python, Next Js**
-- 📫 Contacto: **octaviobissutti3@gmail.com**
-- 📚 Proyectos en mi [Github](https://github.com/octaviobissutti/PI-Pokemon)  
-
-
-
-
-
-### Connect with me:
-<p align="left">
-<a href="https://twitter.com/@otibissutti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@otibissutti" height="30" width="40" /></a>
-<a href="https://fb.com/octaviobissutti" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="octaviobissutti" height="30" width="40" /></a>
-
-</p>
-
-
-<br />
-
-<br />
-
-### Languages and Tools:
-<p align="left">
-  <img src="https://api.iconify.design/logos:javascript.svg" alt="javascript" height="40" width="40"/>
-  <img src="https://api.iconify.design/vscode-icons:file-type-html.svg" alt="html5" height="40" width="40"/>
-  <img src="https://api.iconify.design/vscode-icons:file-type-css.svg" alt="css3" height="40" width="40"/>
-  <img src="https://api.iconify.design/logos:react.svg" alt="react" height="40" width="40"/>
-  <img src="https://api.iconify.design/logos:redux.svg" alt="redux" height="40" width="40"/>  
-  <img src="https://api.iconify.design/logos:nodejs.svg" alt="node" height="40" width="40"/>  
-  <img src="https://api.iconify.design/simple-icons:express.svg" alt="express" height="40" width="40"/>  
-  <img src="https://api.iconify.design/logos:postgresql.svg" alt="postgreSQL" height="40" width="40"/> 
-  <img src="https://api.iconify.design/logos:sequelize.svg" alt="sequelize" height="40" width="40"/> 
-  <img src="https://api.iconify.design/logos:git.svg" alt="git" height="40" width="40"/> 
-  <img src="https://api.iconify.design/logos:terminal.svg" alt="terminal" height="40" width="40"/> 
-  <img src="https://api.iconify.design/logos:visual-studio.svg" alt="visualstudio" height="40" width="40"/> 
-  
-
-<p>
-
-<br />
-<br />
-  
-  ---
-  
- 
-
-<div><p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=octaviobissutti&show_icons=true&theme=dark&locale=es" alt="oti" /></p></div>
-
-<div><p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=octaviobissutti&show_icons=true&theme=dark&locale=es&layout=compact" alt="oti" /></p></div>
-
-  ---
-
-  <h3>Pokemon</h3>
- <a href="https://github.com/octaviobissutti/PI-Pokemon">
- <img align="center" src="https://github-readme-stats-nine-flax.vercel.app/api/pin?username=octaviobissutti&repo=PI-Pokemon&show_owner=true" />
-</a>
-   
-
-<!---
-octaviobissutti/octaviobissutti is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Contact: octaviobissutti3@gmail.com
